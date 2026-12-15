@@ -1,16 +1,21 @@
-## Hi there 👋
+# Halo, saya Sigit 👋
 
-<!--
-**sigitarrr/sigitarrr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mahasiswa **Universitas Jember** yang sedang belajar pemrograman, terutama **Python**.
+*"Dari pada gabut, mending ngoding."*
 
-Here are some ideas to get you started:
+## 🚀 Proyek Unggulan
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Proyek | Deskripsi |
+|---|---|
+| [💈 Barbershop – Sistem Reservasi](https://github.com/sigitarrr/projekk-algo-anjayyy) | Aplikasi CLI Python untuk booking, DP, antrean, check-in, rating, dan laporan bulanan barbershop, dengan penyimpanan CSV. |
+| [🐍 Belajar Python](https://github.com/sigitarrr/belajar-python) | Kumpulan latihan dan tugas Python: simulasi toko, Two Sum, prediksi hasil panen, dan lainnya. |
+
+## 🛠️ Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+
+## 📫 Kontak
+
+- GitHub: [@sigitarrr](https://github.com/sigitarrr)
